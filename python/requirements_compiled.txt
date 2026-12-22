@@ -480,7 +480,7 @@ docker-pycreds==0.4.0
     # via wandb
 docstring-parser==0.15
     # via yahp
-docutils==0.19
+docutils==0.23.1
     # via
     #   -r python/requirements/lint-requirements.txt
     #   myst-parser
